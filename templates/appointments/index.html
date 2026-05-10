@@ -1,0 +1,62 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medibot Appointments | Premium Care</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="simple-page">
+    <main class="simple-shell">
+        <section class="simple-card">
+            <div class="simple-hero">
+                <div>
+                    <p class="simple-kicker">Medibot Appointments</p>
+                    <h1>Book and manage your consultations</h1>
+                    <p class="simple-description">
+                        Schedule specialist visits in minutes, track upcoming consultations, and keep your health journey organized with AI-assisted reminders.
+                    </p>
+                </div>
+                <div class="simple-trust-pill" aria-label="care quality">
+                    <i class="fas fa-shield-heart"></i>
+                    Trusted clinical workflow
+                </div>
+            </div>
+
+            <div class="simple-actions">
+                <a href="{{ url_for('login_page') }}" class="simple-btn primary">
+                    <i class="fas fa-user-check"></i>
+                    Login
+                </a>
+                <a href="{{ url_for('portal_page') }}" class="simple-btn secondary">
+                    <i class="fas fa-robot"></i>
+                    Open Portal
+                </a>
+            </div>
+
+            <div class="simple-grid">
+                <article class="simple-item">
+                    <i class="fas fa-calendar-check"></i>
+                    <h3>Fast booking</h3>
+                    <p>Choose specialty, preferred date, and time slot in under a minute.</p>
+                </article>
+                <article class="simple-item">
+                    <i class="fas fa-lock"></i>
+                    <h3>Secure account</h3>
+                    <p>Your consultations stay linked to a private and encrypted patient profile.</p>
+                </article>
+                <article class="simple-item">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Live dashboard</h3>
+                    <p>Monitor reminders, reports, and wellness trends in one premium dashboard.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
+
